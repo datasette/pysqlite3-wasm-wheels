@@ -27,6 +27,19 @@
       "built": "2026-11-16T06:58:22Z"
     },
     {
+      "sqlite_version": "3.53.7",
+      "filename": "pysqlite3-0.6.2-3.53.7-cp314-cp314-pyemscripten_2026_0_wasm32.whl",
+      "path": "wheels/pysqlite3-0.6.2-3.53.7-cp314-cp314-pyemscripten_2026_0_wasm32.whl",
+      "pysqlite3_version": "0.6.2",
+      "pyodide_version": "314.0.8",
+      "python_tag": "cp314",
+      "abi_tag": "cp314",
+      "platform_tag": "pyemscripten_2026_0_wasm32",
+      "size": 418379,
+      "sha256": "37b296869faebda456eabdf45defaa3dee2c57e2ae85784dfaeec68d9c4a656f",
+      "built": "2026-12-04T22:30:27Z"
+    },
+    {
       "sqlite_version": "3.53.4",
       "filename": "pysqlite3-0.6.2-3.53.4-cp314-cp314-pyemscripten_2026_0_wasm32.whl",
       "path": "wheels/pysqlite3-0.6.2-3.53.4-cp314-cp314-pyemscripten_2026_0_wasm32.whl",
