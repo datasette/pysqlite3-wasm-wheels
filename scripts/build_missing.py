@@ -14,6 +14,7 @@ import argparse
 import concurrent.futures
 import datetime
 import hashlib
+import io
 import itertools
 import json
 import os
@@ -21,8 +22,10 @@ import pathlib
 import re
 import subprocess
 import sys
+import tempfile
+import zipfile
 
-SQLITE_REPO = "https://github.com/sqlite/sqlite.git"
+SQLITE_REPO = os.environ.get("SQLITE_REPO", "https://github.com/sqlite/sqlite.git")
 PYODIDE_VERSION = "314.0.8"
 PYTHON_VERSION = "3.14"
 PYSQLITE3_VERSION = "0.6.2"
@@ -89,6 +92,13 @@ def update_index():
         sha256 = hashlib.sha256(content).hexdigest()
         old = previous.get(path.name, {})
         unchanged = old.get("sha256") == sha256
+        # Record only the options actually packaged with this particular wheel.
+        # Older wheels predate the manifest and have no build_flags field.
+        with zipfile.ZipFile(io.BytesIO(content)) as archive:
+            manifest = "pysqlite3/build_flags.json"
+            flags = None
+            if manifest in archive.namelist():
+                flags = json.loads(archive.read(manifest))
         wheels.append(
             {
                 "sqlite_version": match["sqlite_version"],
@@ -102,6 +112,7 @@ def update_index():
                 "size": len(content),
                 "sha256": sha256,
                 "built": old["built"] if unchanged else now(),
+                **({"build_flags": flags} if flags is not None else {}),
             }
         )
     wheels.sort(key=lambda w: version_key(w["sqlite_version"]), reverse=True)
@@ -147,20 +158,26 @@ def _build_one(version, **output):
         PYTHON_VERSION=PYTHON_VERSION,
         PYSQLITE3_VERSION=PYSQLITE3_VERSION,
     )
-    for stale in WHEELS_DIR.glob(f"pysqlite3-*-{version}-*.whl"):
-        stale.unlink()
-    code = run("scripts/build.sh", version, env=env, **output).returncode
-    if code == 3:
-        return None, CLONE_FAILED
-    if code != 0:
-        return None, "build failed"
-    built = list(WHEELS_DIR.glob(f"pysqlite3-*-{version}-*.whl"))
-    if len(built) != 1:
-        return None, f"expected one wheel, found {len(built)}"
-    if run("node", "scripts/test.mjs", built[0], version, **output).returncode != 0:
-        built[0].unlink()
-        return None, "test failed"
-    return built[0], None
+    # A failed rebuild should leave the last working wheel in place.
+    WHEELS_DIR.mkdir(exist_ok=True)
+    with tempfile.TemporaryDirectory(dir=WHEELS_DIR) as stage:
+        env["WHEELS_DIR"] = stage
+        code = run("scripts/build.sh", version, env=env, **output).returncode
+        if code == 3:
+            return None, CLONE_FAILED
+        if code != 0:
+            return None, "build failed"
+        built = list(pathlib.Path(stage).glob(f"pysqlite3-*-{version}-*.whl"))
+        if len(built) != 1:
+            return None, f"expected one wheel, found {len(built)}"
+        test = run("node", "scripts/test.mjs", built[0], version, "--require-flags", **output)
+        if test.returncode:
+            return None, "test failed"
+        wheel = built[0].replace(WHEELS_DIR / built[0].name)
+        for stale in WHEELS_DIR.glob(f"pysqlite3-*-{version}-*.whl"):
+            if stale != wheel:
+                stale.unlink()
+        return wheel, None
 
 
 def record_failure(version, error):
@@ -209,7 +226,7 @@ def main():
     elif args.command == "build":
         versions = (args.versions or missing_versions())[: args.max]
         failed = []
-        if args.jobs > 1:
+        if args.jobs > 1 and versions:
             # The first build runs alone, since it may have to install the tools
             logs = ROOT / "build" / "logs"
             first = [(versions[0], build_one(versions[0], logs / f"{versions[0]}.log"))]

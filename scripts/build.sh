@@ -4,7 +4,7 @@
 #   scripts/build.sh 3.54.1
 #
 # The SQLite source comes from the matching "version-X.Y.Z" tag of the GitHub
-# mirror. The finished wheel is written to wheels/X.Y.Z/.
+# mirror. The finished wheel is written to wheels/.
 #
 # Requires: uv, git, make, a C compiler and tclsh (older SQLite releases need
 # tclsh to generate the amalgamation).
@@ -49,7 +49,9 @@ mkdir "$SRC/bld"
 (
   cd "$SRC/bld"
   ../configure >configure.log 2>&1 || { tail -n 40 configure.log; exit 1; }
-  make sqlite3.c >make.log 2>&1 || { tail -n 40 make.log; exit 1; }
+  # Both Lemon and mkkeywordhash need the syntax flags.
+  parser_flags="$(python "$ROOT/scripts/build_flags.py" "$SRC")"
+  make sqlite3.c OPTS="$parser_flags" >make.log 2>&1 || { tail -n 40 make.log; exit 1; }
 )
 
 # 3. pysqlite3, with the amalgamation dropped into its root. setup.py compiles
@@ -66,20 +68,27 @@ cp "$SRC/bld/sqlite3.c" "$SRC/bld/sqlite3.h" "$PKG/"
 # 4. Build. No mmap in WASM. -fvisibility=hidden stops the wheel's SQLite
 #    symbols resolving against the SQLite that is statically linked into Pyodide
 cd "$PKG"
-grep -v SQLITE_MAX_MMAP_SIZE setup.py >setup.py.new && mv setup.py.new setup.py
+# Manage UPDATE_DELETE_LIMIT here so setup.py cannot enable it independently.
+grep -vE 'SQLITE_MAX_MMAP_SIZE|SQLITE_ENABLE_UPDATE_DELETE_LIMIT' setup.py >setup.py.new
+mv setup.py.new setup.py
+flags="$(python "$ROOT/scripts/build_flags.py" "$SRC" --output pysqlite3/build_flags.json)"
+echo "SQLite $SQLITE_VERSION flags: $flags"
+# Keep the exact selection with the wheel so the index can be rebuilt offline.
+echo 'include pysqlite3/build_flags.json' >> MANIFEST.in
 # shellcheck disable=SC1091
 source "$(pyodide config get emsdk_dir)/emsdk_env.sh" >/dev/null 2>&1
-CFLAGS="-fvisibility=hidden -DSQLITE_THREADSAFE=0" pyodide build .
+CFLAGS="-fvisibility=hidden -DSQLITE_THREADSAFE=0 $flags" pyodide build .
 
 # 5. Every build produces the same filename, so put the SQLite version in the
 #    wheel filename's optional build tag slot, straight after the pysqlite3
 #    version: pysqlite3-0.6.2-3.54.1-cp314-cp314-pyemscripten_2026_0_wasm32.whl
 #    The rest of the name is the Python / Pyodide ABI the wheel is compatible with.
-mkdir -p "$ROOT/wheels"
+WHEELS_DIR="${WHEELS_DIR:-$ROOT/wheels}"
+mkdir -p "$WHEELS_DIR"
 for whl in dist/*.whl; do
   name="$(basename "$whl")"
   prefix="pysqlite3-$PYSQLITE3_VERSION-"
-  out="$ROOT/wheels/${prefix}${SQLITE_VERSION}-${name#"$prefix"}"
+  out="$WHEELS_DIR/${prefix}${SQLITE_VERSION}-${name#"$prefix"}"
   cp "$whl" "$out"
   echo "Built $out"
 done

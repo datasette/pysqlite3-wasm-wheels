@@ -1,0 +1,35 @@
+{
+  "SQLITE_ENABLE_DBSTAT_VTAB": {
+    "min_version": "3.9.0",
+    "note": "Inspect pages, payload and unused space by table or index with dbstat. Require direct SELECT support because querying the older virtual table traps in WASM on 3.8.10."
+  },
+  "SQLITE_ENABLE_OFFSET_SQL_FUNC": {
+    "note": "Use sqlite_offset(column) to locate the table or index record supplying a value."
+  },
+  "SQLITE_ENABLE_BYTECODE_VTAB": {
+    "note": "Query virtual machine instructions with bytecode(sql) and the tables and indexes a statement touches with tables_used(sql)."
+  },
+  "SQLITE_ENABLE_EXPLAIN_COMMENTS": {
+    "note": "Add readable comments to EXPLAIN output and bytecode()."
+  },
+  "SQLITE_ENABLE_STMTVTAB": {
+    "note": "Use sqlite_stmt to inspect prepared SQL, memory and execution counters on the current connection."
+  },
+  "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION": {
+    "note": "Allow EXPLAIN to analyze queries that reference unavailable SQL functions."
+  },
+  "SQLITE_ENABLE_GEOPOLY": {
+    "note": "Add polygon area, containment and overlap tests using the R*Tree support already enabled by pysqlite3."
+  },
+  "SQLITE_ENABLE_PERCENTILE": {
+    "note": "Add median(), percentile(), percentile_cont() and percentile_disc() when included in the SQLite amalgamation."
+  },
+  "SQLITE_ENABLE_ORDERED_SET_AGGREGATES": {
+    "parser": true,
+    "note": "Accept WITHIN GROUP (ORDER BY ...) syntax. The built-in percentile functions are available from SQLite 3.51.0."
+  },
+  "SQLITE_ENABLE_UPDATE_DELETE_LIMIT": {
+    "parser": true,
+    "note": "Allow ORDER BY and LIMIT on UPDATE and DELETE. The compiler flag alone leaves the parser unchanged."
+  }
+}
