@@ -9,9 +9,21 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 430928,
-      "sha256": "ffbcc4c44e5debf8638ed178fcab1b076f247b613657a1fcce27c7b2cbddf1d9",
-      "built": "2026-12-07T15:13:18Z"
+      "size": 445448,
+      "sha256": "6bc38a96263c8c1b51cc40456873fcfb56643a3de3523f7e795430cac2cca74a",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_PERCENTILE",
+        "SQLITE_ENABLE_ORDERED_SET_AGGREGATES",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.54.1",
@@ -22,9 +34,21 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 422393,
-      "sha256": "c0e70204ffd2bb545d1ed2502ac4adfe40f197d234f85e2b8ce39f956dd36c0c",
-      "built": "2026-11-16T06:52:46Z"
+      "size": 437660,
+      "sha256": "28f01197a28ee224de4dca86f458fbc25a70ab8164e3faf0066164f05b2f5ed6",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_PERCENTILE",
+        "SQLITE_ENABLE_ORDERED_SET_AGGREGATES",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.54.0",
@@ -35,9 +59,21 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 422313,
-      "sha256": "8b25c16ab17a2fa9c4549bc283cfa561e4038c01635719951205c82df4edf113",
-      "built": "2026-11-16T06:58:22Z"
+      "size": 437579,
+      "sha256": "2134b47dedb616eeded78a17f6610dd90348b8cfb0f2e1c36256439b6a6086ab",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_PERCENTILE",
+        "SQLITE_ENABLE_ORDERED_SET_AGGREGATES",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.53.7",
@@ -48,9 +84,21 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 418379,
-      "sha256": "37b296869faebda456eabdf45defaa3dee2c57e2ae85784dfaeec68d9c4a656f",
-      "built": "2026-12-04T22:30:27Z"
+      "size": 433060,
+      "sha256": "98f59e0187d4defb06d26c44988ddbd96fcb48d993eb6e4beef5f980fb2fce51",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_PERCENTILE",
+        "SQLITE_ENABLE_ORDERED_SET_AGGREGATES",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.53.4",
@@ -61,9 +109,21 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 418123,
-      "sha256": "7f93e3279a6ced0c6766eb1a792da9807a5d6048b1aa22c41cf2586367350376",
-      "built": "2026-11-16T06:58:55Z"
+      "size": 432768,
+      "sha256": "53025dedeae775d75a9fe4e713dad52d1f5b69dce7a41bce4bacbebffc732be2",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_PERCENTILE",
+        "SQLITE_ENABLE_ORDERED_SET_AGGREGATES",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.53.3",
@@ -74,9 +134,21 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 417990,
-      "sha256": "b1f11d6d363ca6da027604372f2f6c4399a81a539ef6c9e27d418b917c3813cf",
-      "built": "2026-11-16T06:58:59Z"
+      "size": 432595,
+      "sha256": "ce91e143caee99be50d2c77bf83ca500e118ccdf4d40cb27159339799aec9180",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_PERCENTILE",
+        "SQLITE_ENABLE_ORDERED_SET_AGGREGATES",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.53.2",
@@ -87,9 +159,21 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 417573,
-      "sha256": "d5ad962370cb7f67dd6876e1f2f1b39a4155396fd59c4d0bb94294d4d2e25189",
-      "built": "2026-11-16T06:59:01Z"
+      "size": 432228,
+      "sha256": "1bf16e466c1eda9e1cc3141d970432b74836ab04d36b153d0f51a9cb6d7d0ea2",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_PERCENTILE",
+        "SQLITE_ENABLE_ORDERED_SET_AGGREGATES",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.53.1",
@@ -100,9 +184,21 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 416929,
-      "sha256": "b58edbed54bd2737449fe57debdb51d2e410a475687e85589f4a04cb152e803d",
-      "built": "2026-11-16T06:58:59Z"
+      "size": 431433,
+      "sha256": "b6453cc33e072460726422c3bbe60fbb157bc7fdad0364c0b2f595de552a0d59",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_PERCENTILE",
+        "SQLITE_ENABLE_ORDERED_SET_AGGREGATES",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.53.0",
@@ -113,9 +209,21 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 416873,
-      "sha256": "5569fc355e729f182cf86da154f01948a5b44d688afaa26c83cf6dee44819cd1",
-      "built": "2026-11-16T06:59:00Z"
+      "size": 431468,
+      "sha256": "6117340d2e2f2d6a0c91d8b3309dde74261d30a3b86c65b7cde626f519cbca2c",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_PERCENTILE",
+        "SQLITE_ENABLE_ORDERED_SET_AGGREGATES",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.52.0",
@@ -126,9 +234,21 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 415347,
-      "sha256": "a9669f389c644e9feb8f573444c1f4369dc7214089bde243d107ba0dac4b7fa9",
-      "built": "2026-11-16T06:58:59Z"
+      "size": 429740,
+      "sha256": "0aa11dfe0f9ea26840d99d6ee435e4a2382d8c861397456444499869d9243c4c",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_PERCENTILE",
+        "SQLITE_ENABLE_ORDERED_SET_AGGREGATES",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.51.3",
@@ -139,9 +259,21 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 411711,
-      "sha256": "468caf240983d25bca29c7f0f9653704a080d5f91fa402a513d1ac563bee4d30",
-      "built": "2026-11-16T06:58:59Z"
+      "size": 425412,
+      "sha256": "2bbbe9bb2aa0e5570be1cf9e3d3b89c961f7e6d9345be9a34583375339b93920",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_PERCENTILE",
+        "SQLITE_ENABLE_ORDERED_SET_AGGREGATES",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.51.2",
@@ -152,9 +284,21 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 411604,
-      "sha256": "67ffdb11c12bd4ba47c7983903b0b286fff325ecc12b4b10eaf372eb19f345c5",
-      "built": "2026-11-16T07:35:41Z"
+      "size": 425393,
+      "sha256": "c10eab99296a31b54e07a1ca393d1e2c2e3b166d2983363fb0227ed0d04c3679",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_PERCENTILE",
+        "SQLITE_ENABLE_ORDERED_SET_AGGREGATES",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.51.1",
@@ -165,9 +309,21 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 411528,
-      "sha256": "4797dc714ba00491c96388a4874d9a8becf27253ffe2093f346c23d0c4ab5d1e",
-      "built": "2026-11-16T06:59:21Z"
+      "size": 425301,
+      "sha256": "436704c0461741f47c265277f43ca72ec022995a691f1a1654a20e51701cc0b3",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_PERCENTILE",
+        "SQLITE_ENABLE_ORDERED_SET_AGGREGATES",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.51.0",
@@ -178,9 +334,21 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 411448,
-      "sha256": "ce2deccfe6fe41e0ca4a826fa98f901e7cca0978b1fb7382b93183ec18740ff8",
-      "built": "2026-11-16T06:59:26Z"
+      "size": 425236,
+      "sha256": "e15bcd21db7ddf5eccf227eda8a3316a511e374eef0c0433a894b91622b1680f",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_PERCENTILE",
+        "SQLITE_ENABLE_ORDERED_SET_AGGREGATES",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.50.4",
@@ -191,9 +359,20 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 409397,
-      "sha256": "9e0256bc238fb3b7498fd8e100d97fae9aa9b44535b83446aa05e93654053478",
-      "built": "2026-11-16T06:59:26Z"
+      "size": 421865,
+      "sha256": "069ad61b3f61ab6405a2c995e6ee33daa3d7f741b8944a6ecde063710fe140df",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_ORDERED_SET_AGGREGATES",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.50.3",
@@ -204,9 +383,20 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 409395,
-      "sha256": "5aa6923e8d967363537ab901729deaca421d6c9d16c885a25fa91462643be8d6",
-      "built": "2026-11-16T06:59:32Z"
+      "size": 421844,
+      "sha256": "5a68d6f33d134d9141a4fdfd8f5054e99f4fd5f4ff1262217dbe7507e8a1777f",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_ORDERED_SET_AGGREGATES",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.50.2",
@@ -217,9 +407,20 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 409400,
-      "sha256": "88773258ddf51e418f445213409161169781a31ebbfc7fcbaeded45c738711ea",
-      "built": "2026-11-16T06:59:32Z"
+      "size": 421834,
+      "sha256": "78e46907542264ba35d34b297f42d6bf0bf219666082a890b2b6185b7afd54ad",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_ORDERED_SET_AGGREGATES",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.50.1",
@@ -230,9 +431,20 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 409363,
-      "sha256": "4fb3268ab91840f34f931be12388c284869968cbb7a1f8f5a30866b337ffd2ed",
-      "built": "2026-11-16T06:59:32Z"
+      "size": 421783,
+      "sha256": "4b54a7a836a5aabb17c4cd7fd1665553ff017713336ac111ad97611d0551e787",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_ORDERED_SET_AGGREGATES",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.50.0",
@@ -243,9 +455,20 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 409305,
-      "sha256": "31c7b0452c83de151c003e4ecb04c613d3a00fc797b87dcafe07f6328aff73ca",
-      "built": "2026-11-16T06:59:33Z"
+      "size": 421749,
+      "sha256": "b67780be1ba22d8a14fc18dc17bee172e1dbc305f74c646551a1e9dcaf4dc757",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_ORDERED_SET_AGGREGATES",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.49.2",
@@ -256,9 +479,20 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 408612,
-      "sha256": "0af90a0efe5a3cfd806e2e54dcf319a060f30b72227f1c8f2ca2a342ab0726fe",
-      "built": "2026-11-16T06:59:36Z"
+      "size": 421028,
+      "sha256": "977c2138fb9ebcaee385bd52ad90174f3c043620262b377346c2c7dd1a4ae1f0",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_ORDERED_SET_AGGREGATES",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.49.1",
@@ -269,9 +503,20 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 408590,
-      "sha256": "1abe7b14a06057886b0a9868b8ba485f1f3c99427affb7a914df1bda423d1695",
-      "built": "2026-11-16T06:59:48Z"
+      "size": 421016,
+      "sha256": "f3bda52912e9918343fb5cc39b10c0d406842f7bb7ae1298f00bf28ff6e51108",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_ORDERED_SET_AGGREGATES",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.49.0",
@@ -282,9 +527,20 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 408569,
-      "sha256": "c07b7b056e72a512a34feccafa184fd86d1a195cd803ece4a332ce871e24bd77",
-      "built": "2026-11-16T06:59:53Z"
+      "size": 420999,
+      "sha256": "8cda84c560790178169945b81019bf78b7197a09e2143c4ad51a328c720f3178",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_ORDERED_SET_AGGREGATES",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.48.0",
@@ -295,9 +551,20 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 408102,
-      "sha256": "10496858b1da20c1aeef9353d47c68b5729512bef8a6f3e68fbfc4075fe5b3c5",
-      "built": "2026-11-16T06:59:53Z"
+      "size": 420646,
+      "sha256": "4e6fa896ec02d616cc20b6ca843e86e7010d8a44aec28150a4669013d1f7e1c6",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_ORDERED_SET_AGGREGATES",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.47.2",
@@ -308,9 +575,20 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 407048,
-      "sha256": "d7c8eee7200f0693f24c49d9d310e7d47986a8e236143b5fde2ec9e4a8cd8ca6",
-      "built": "2026-11-16T07:00:04Z"
+      "size": 419737,
+      "sha256": "f889df272440d592abffe557fd4ac181d52c46f53a2a87bb8c83d42cb50bc2f7",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_ORDERED_SET_AGGREGATES",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.47.1",
@@ -321,9 +599,20 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 407061,
-      "sha256": "62000072ff4c9b0dee99c24af5a4da1aa0711547d40ae08958215d50cbb8cfc8",
-      "built": "2026-11-16T07:00:07Z"
+      "size": 419731,
+      "sha256": "86239d15f99483dcf45c63144f84dabcc7659989ca9854b9a97ff58c3e9fa337",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_ORDERED_SET_AGGREGATES",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.47.0",
@@ -334,9 +623,20 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 407013,
-      "sha256": "0caec80f839f2002d78ae374758164abcdc973740b1a869d251ff126a6872423",
-      "built": "2026-11-16T07:00:07Z"
+      "size": 419682,
+      "sha256": "9a2853dc638e82185276a9ef5a09b99bd7279d4115a74006ea577fe7097fe943",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_ORDERED_SET_AGGREGATES",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.46.1",
@@ -347,9 +647,19 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 403363,
-      "sha256": "d8fe5d69f387a0c880bcfaa9f61ec0a904644673518547412700bcf8c8507d70",
-      "built": "2026-11-16T07:00:10Z"
+      "size": 415867,
+      "sha256": "2a47fbc2ebb1cd23b4afc23e652c02b686c782e0c7a0e6b9d0e28a001ffa8a40",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.46.0",
@@ -360,9 +670,19 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 403271,
-      "sha256": "e4c648d4094db5e4216ddbd97d1281669290d8b2099fc71de9c0bcbc9c5dbae2",
-      "built": "2026-11-16T07:00:10Z"
+      "size": 415770,
+      "sha256": "81fd6d584abd810b9a8c70af99738b928692ba7b6cf3d67e893424187e9a323d",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.45.3",
@@ -373,9 +693,19 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 399726,
-      "sha256": "30469a6cf7bb3fe07a6a4d3edf0a5f3a12a4a2f03378603dc29701c3fa076405",
-      "built": "2026-11-16T07:00:19Z"
+      "size": 412837,
+      "sha256": "ec36953069394e10dec22a953e5cbc1053b77bb3ad5161186bfa6ce74628b452",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.45.2",
@@ -386,9 +716,19 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 399790,
-      "sha256": "120091eed74f2c5abe63d0adac8e8e99d47ce6081443b58b7056ce0045e04b5b",
-      "built": "2026-11-16T07:00:26Z"
+      "size": 412854,
+      "sha256": "8f2c226c90175b8768b28a4362d77aa5a150fb63dde9e4883da1805c7c813b46",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.45.1",
@@ -399,9 +739,19 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 399383,
-      "sha256": "f60334bcf91dde7d8666600978025c3a2b229ef533df921fe774a249b94687c0",
-      "built": "2026-11-16T07:00:26Z"
+      "size": 412569,
+      "sha256": "829cef8ce0720adbb1b17fffebc6ab4cd644de1fecdf0f095e1db4020156459a",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.45.0",
@@ -412,9 +762,19 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 399597,
-      "sha256": "fe6fe84304e84ebddf4a79031433a106ea2ecefea5d43e440c50825805eecf67",
-      "built": "2026-11-16T07:00:35Z"
+      "size": 412630,
+      "sha256": "0e5afdf78c44dd6b3c94e15bf9a6af81b815398bc5922485bbc7242bd0e5c10b",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.44.5",
@@ -425,9 +785,19 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 393803,
-      "sha256": "21584c0c15534c9ece0eb30afa084a9b7493d185349d5dda2394b78c49ed2d63",
-      "built": "2026-11-16T07:00:35Z"
+      "size": 407195,
+      "sha256": "a07fa0e191bf81ee74584ec90f8efa84f6ab8f5aa894fe641d1d70357c4e5362",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.44.4",
@@ -438,9 +808,19 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 393767,
-      "sha256": "a648f7367c0243d18dc0c5bf8ffba4f7b5d643ffcef945881d9d74df044bec9f",
-      "built": "2026-11-16T07:00:40Z"
+      "size": 407175,
+      "sha256": "9b40c002a0c33bc96842649171e0bb4ce6c75c469549bc62b8a4f542247835ac",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.44.3",
@@ -451,9 +831,19 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 393813,
-      "sha256": "1002dc9f28e34938976c8b1eb16b733efc0c6909f3fa31fdf7d12ff9ab3a5d3e",
-      "built": "2026-11-16T07:01:16Z"
+      "size": 407178,
+      "sha256": "ac6f084b1d9ca335c925172b65fe523f0b38df00b17eef80ec39139ec25874bb",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.44.2",
@@ -464,9 +854,19 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 393635,
-      "sha256": "b368160babedf90a4ed231d008178a854d8fa21a1705c582632a2b0c44f6609c",
-      "built": "2026-11-16T07:01:53Z"
+      "size": 406935,
+      "sha256": "c38116f41d37ec14bea06b9d6859847aeee60d38aca907d03f849b2ec4bb4656",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.44.1",
@@ -477,9 +877,19 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 393628,
-      "sha256": "0f5877f7141081c753f0ace50f3832240c76c7ce1c88e241195edde78f9591ef",
-      "built": "2026-11-16T07:10:40Z"
+      "size": 406941,
+      "sha256": "5c0b618738de9a538f9288a6388ea253f33a0c72384d5dc6d30f65e0d7dfdcf8",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.44.0",
@@ -490,9 +900,19 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 393487,
-      "sha256": "1961e9333246b4e73dc0d3d33dd689d67677f277545aedcb7ebf177b42f0e73c",
-      "built": "2026-11-16T06:55:07Z"
+      "size": 406845,
+      "sha256": "86997dd48b1b8f457b7b3a35d22f49ab83c29254fd02c316b5b18b60980dfe14",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.43.2",
@@ -503,9 +923,19 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 390976,
-      "sha256": "f74bd8225942471eb638dce7c784a9a13e56b43fc02d6266ec2905abdeea5f80",
-      "built": "2026-11-16T07:01:28Z"
+      "size": 403923,
+      "sha256": "656a4979deb91242a43ee3a9aee572f61d9ae9d8f6373e3b7658fd73784bba1d",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.43.1",
@@ -516,9 +946,19 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 390999,
-      "sha256": "6d6c4261e6ab95e1f9c1e9ec99e040a62d6dbfc262571c4105b99d8ee16eb66f",
-      "built": "2026-11-16T07:01:24Z"
+      "size": 403955,
+      "sha256": "e9044328074f24668a55763ad357f04a38c8b617478d928a5e3e1a18b9537114",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.43.0",
@@ -529,9 +969,19 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 390984,
-      "sha256": "2b0bf4f9b1275d8d1c7b7208f424c1aba1c45b296cee9bfde77bfe819dbc641c",
-      "built": "2026-11-16T07:01:27Z"
+      "size": 403900,
+      "sha256": "c3a362a3fe95647e8adc3da8cadcfb88580270117a048159057b51843e2b7aa2",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.42.1",
@@ -542,9 +992,19 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 385606,
-      "sha256": "1bda89baae3636e1cfc3ade05090a2ed06222db2e321491c50d44e43bbbcc426",
-      "built": "2026-11-16T07:01:27Z"
+      "size": 397790,
+      "sha256": "38f943cb18a5f18fb26734629f2c234f64c5d2668f879db9a4efaef37faf0f5c",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.42.0",
@@ -555,9 +1015,19 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 385555,
-      "sha256": "8f276b3bd6056214752658d2498a62466ddb3957290cf38b093cf4d32bfe5af6",
-      "built": "2026-11-16T07:01:27Z"
+      "size": 397722,
+      "sha256": "3a808965babf084519733650b4dcb32f162873dae87309ca7fe02af7af71dee3",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.41.2",
@@ -568,9 +1038,19 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 380689,
-      "sha256": "8eadf513b15a1994cbf41e1d3c6fce1ab91349ca3a9d482c87abd94a7dcbb5b8",
-      "built": "2026-11-16T07:01:27Z"
+      "size": 392809,
+      "sha256": "1a20ea70e30c0fe357b849bd9214704c7f2013bd73bbb34967ecf563fd8ac9ea",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.41.1",
@@ -581,9 +1061,19 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 380575,
-      "sha256": "6777d572c638b171afb13faae44c699952803f7123eafaf39708cde680def86d",
-      "built": "2026-11-16T07:01:47Z"
+      "size": 392714,
+      "sha256": "14ac99db457d15127c3c743a55e62fc21e9cbe16b99de5ef596b8825f74e65c6",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.41.0",
@@ -594,9 +1084,19 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 380483,
-      "sha256": "fae02f5bd637d10985a7a4535b899410f9e8114468c3f8c60d0ba3f6f97aa23e",
-      "built": "2026-11-16T07:01:53Z"
+      "size": 392644,
+      "sha256": "5d3d312d685ed395c0664f5a70a3f6430cc5131ab820f5f419e0c742cf62ac10",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.40.1",
@@ -607,9 +1107,19 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 378385,
-      "sha256": "48e1c6b60801bfc6dcd75e2c5d0ae5b54acd925de92089244ff02100a79ea0d5",
-      "built": "2026-11-16T07:01:57Z"
+      "size": 390761,
+      "sha256": "83056b3ce81677d9271ff225e39158dbd3719a9df5bbb4a7ca161e8d61e7fa43",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.40.0",
@@ -620,9 +1130,19 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 378242,
-      "sha256": "326e57733bcf75ca7800caa78e58858f064870faf426ea582d07494f92ecc857",
-      "built": "2026-11-16T07:02:03Z"
+      "size": 390668,
+      "sha256": "44ccc656ad137781c7c83aaa016281d04bbd9fc91b00a0cfc1d7c2225bb4d620",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.39.4",
@@ -633,9 +1153,19 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 375318,
-      "sha256": "74a3da7c379e605fb5d9927213643cda4420953cdb765e95c689162b8222ce0a",
-      "built": "2026-11-16T07:02:03Z"
+      "size": 387912,
+      "sha256": "e684eea9aa916aa4f2b1056c0b1686919f70dc5aa577afe569dbccee1ee9986e",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.39.3",
@@ -646,9 +1176,19 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 375272,
-      "sha256": "c6685087b88a3172822a8a928306cb3671b63520d57c7c8bd075c07ccc705b7e",
-      "built": "2026-11-16T07:02:03Z"
+      "size": 387896,
+      "sha256": "2c1ceb9cffc961d8d0dce91ce4959bc1ee9d8c7fe492fb414414346f41b07aba",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.39.2",
@@ -659,9 +1199,19 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 375221,
-      "sha256": "6a71a42ea78624663b331617f35a16be7d4680bdb0e6c5349d1e6f6f7c1accc6",
-      "built": "2026-11-16T07:01:59Z"
+      "size": 387851,
+      "sha256": "9abfa44d44a792607766146c4839b63818e2c7642790fce3e33f86824c0df596",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.39.1",
@@ -672,9 +1222,19 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 375122,
-      "sha256": "89cd7bb05a306b750441056ec3b9e57efda4fecea28bd9bb41ff0f2fb79aecd8",
-      "built": "2026-11-16T07:02:17Z"
+      "size": 387745,
+      "sha256": "902b0636dc5c53e4a965d37a34d434673bebab52e12268aa8864e2ad9089ffa1",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.39.0",
@@ -685,9 +1245,19 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 375124,
-      "sha256": "4a4c0b154ef1eca4aa4929a4a971dff6068bbc31110d55250cac819465e4dc24",
-      "built": "2026-11-16T07:02:23Z"
+      "size": 387684,
+      "sha256": "fa3479629e01d8919733895a1a5d4df7bee4bf1ce7ae6eee4efed1f0d3110abf",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.38.5",
@@ -698,9 +1268,19 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 371674,
-      "sha256": "8a2f53f90020282a1b3a963bed877d759f7d0109afab1f4333c4d577a5a8f84a",
-      "built": "2026-11-16T07:02:27Z"
+      "size": 384665,
+      "sha256": "c0409177dd8a11a4cac49ca9eb6a812f36d3aeff5588aabfbfdf4e390a932315",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.38.4",
@@ -711,9 +1291,19 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 371667,
-      "sha256": "b5c8b0e86efb334236343b9d44beb1b578c35182e8b407f7d97e1a554553a501",
-      "built": "2026-11-16T07:02:27Z"
+      "size": 384666,
+      "sha256": "288ecf74dee0cf7ae0fd1f1aacaa3e293a3d200918f953da9248244135d4624d",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.38.3",
@@ -724,9 +1314,19 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 371636,
-      "sha256": "94e215293baa4ab8d350c4ba66c13778b2730097973e4a857821708b41d25f21",
-      "built": "2026-11-16T07:02:30Z"
+      "size": 384641,
+      "sha256": "9f9f0a7b028a766f25fb7af908318a15edf8a5a79b7522380f74d94a82d4960b",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.38.2",
@@ -737,9 +1337,19 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 371600,
-      "sha256": "0fb8c77defdd2777c909955b32633849a54747a5d3c3b0bffd02380920d1ba2f",
-      "built": "2026-11-16T07:02:36Z"
+      "size": 384571,
+      "sha256": "2d65b77e846a9cc98a33ab61a0ff57b82b30e514ea55a7cf6c1ccb035b392d08",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.38.1",
@@ -750,9 +1360,19 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 371519,
-      "sha256": "9afc5859f36b9729602321a0a1b10a600f6469ad3c978c64ae0e34bedf694a7f",
-      "built": "2026-11-16T07:02:36Z"
+      "size": 384547,
+      "sha256": "3726f30f8878ff32e682236f55289c9866f882c71af65b0f69b7c1a13ed90acc",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.38.0",
@@ -763,9 +1383,19 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 371479,
-      "sha256": "16a074adb98dfd9b5021ee6365acf34eaf50f114b068208a1a97315a07bca682",
-      "built": "2026-11-16T07:02:39Z"
+      "size": 384446,
+      "sha256": "5ce92443a317cb775e12462b08436cf5c8fa1e3d869d26bc9cc80fd5c050aa17",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.37.2",
@@ -776,9 +1406,19 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 368269,
-      "sha256": "5b713b1a5f5163d2be25d203180085dad8f9c2abe25f395ab26bd22c6db8b800",
-      "built": "2026-11-16T07:02:51Z"
+      "size": 381012,
+      "sha256": "4ce90d2682cc1c7e912a5fb9f98a56782d5b9c39faec240a87c8b3d00c0c4a9a",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.37.1",
@@ -789,9 +1429,19 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 368194,
-      "sha256": "0f4eebb727ab8c717ebca6d7100c574f8339b86e5bd67bb81fa76d0484158ac1",
-      "built": "2026-11-16T07:02:52Z"
+      "size": 380896,
+      "sha256": "7a373fe3da909875feac49c7d342f5038814016d307b79708dab33023c332482",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.37.0",
@@ -802,9 +1452,19 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 368193,
-      "sha256": "20211d225e95df07b0b81084dfd5f4f4596250eeb17a35e1f763c83c84a5ee62",
-      "built": "2026-11-16T07:02:59Z"
+      "size": 380883,
+      "sha256": "c5c98189a293903f62797210a525f54a824660f5eb408865859ea24c6e899b8e",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.36.0",
@@ -815,9 +1475,19 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 364063,
-      "sha256": "d911c66656c86c9eafca5312886a6bda35ed9d78a4d009c6118f59c523c5d239",
-      "built": "2026-11-16T07:03:00Z"
+      "size": 376437,
+      "sha256": "b5d5371f059ad2edd116f77164210c4d18e1b5fb35e29a810e8fa13abd9d6e58",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.35.5",
@@ -828,9 +1498,19 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 364150,
-      "sha256": "4a48445bde77acbffd4a57498e1fcb85b2e3752b10bdee6306c3d372b93ca8f6",
-      "built": "2026-11-16T07:03:00Z"
+      "size": 376336,
+      "sha256": "880e052dde81cd41d1e31bb6ae3e79efb9eaac67b1d0f7b1acaf4249ee7ae458",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.35.4",
@@ -841,9 +1521,19 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 364038,
-      "sha256": "b14f434eab21e3660e177920b1e4fdf96ec4a98d76b0bd0e1320b0435251f9a4",
-      "built": "2026-11-16T07:03:27Z"
+      "size": 376229,
+      "sha256": "a80de18b4ecd4aa9de18f934885140a19833ac151eb36e8005ed1cd79ceaa213",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.35.3",
@@ -854,9 +1544,19 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 363939,
-      "sha256": "e7f7cb45a6c7c933f8094e7b05a565a2c327c935f7726b721e21269a7e0c92a2",
-      "built": "2026-11-16T07:05:51Z"
+      "size": 376106,
+      "sha256": "af58f40937528f824b090ac7c843393e9090925f2cb1e8a6dbdb4033bb9b8e64",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.35.2",
@@ -867,9 +1567,19 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 363929,
-      "sha256": "247be12c6779f3d2907c7dea105e90b9709738f340add19c20ed0471484439cb",
-      "built": "2026-11-16T07:04:26Z"
+      "size": 376128,
+      "sha256": "4de83af5312ef65829e3b295248ab14bb820501fd6934f0c9d1b9e1c4a655a34",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.35.1",
@@ -880,9 +1590,19 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 363896,
-      "sha256": "ee9ef81dc62ef7a4f00057438d72d63a7e6fb854982748b4640e3c4a37748179",
-      "built": "2026-11-16T07:11:40Z"
+      "size": 376127,
+      "sha256": "4c1a4330947ed56a64692cadcf5fb9b5df4d3823945d6eb6edf605b3a998a126",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.35.0",
@@ -893,9 +1613,19 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 363827,
-      "sha256": "c6d56f8a631043965c508c202bc3a06f5c9a48af4b3aefa52cce2115de63e53a",
-      "built": "2026-11-16T07:04:54Z"
+      "size": 376050,
+      "sha256": "3feeec9cb5a28767ab9bc7f7e31fe0c33e50aff340f5d7bc186af1b24711e7b5",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.34.1",
@@ -906,9 +1636,19 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 358241,
-      "sha256": "f8bb0a504fb771f4f3eed3d6c3d929c5565736eec6d45ee3cf098065c62bc58d",
-      "built": "2026-11-16T07:06:30Z"
+      "size": 369906,
+      "sha256": "00375118d636ce25726fe61e69ec8aec30fb4067916fe9ac37a4b9d2eabc4d7d",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.34.0",
@@ -919,9 +1659,19 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 358234,
-      "sha256": "db18bc8aeabf04bdf2544d8e318578c71d179b4a5ea263443963df289f943acd",
-      "built": "2026-11-16T07:11:40Z"
+      "size": 369901,
+      "sha256": "659d3a6b3effd2adb938a9eff2a5ed6a5034377c6a9f0e34a12d24dd366fe740",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.33.0",
@@ -932,9 +1682,19 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 356288,
-      "sha256": "703e7c7304a84f844cc35a8768d07a7536b05480975934cd602f80fbfb45e0a3",
-      "built": "2026-11-16T07:04:54Z"
+      "size": 367542,
+      "sha256": "9448a18a1cdd1334445c8cb5e626ad6347a013262c1417b667f5cb6baef6da30",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.32.3",
@@ -945,9 +1705,19 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 354674,
-      "sha256": "0513c213bfbc0f46b9db7595751aaec655c878783f773dbc84b81138c62de5fc",
-      "built": "2026-11-16T07:04:35Z"
+      "size": 366246,
+      "sha256": "9ca499f2c768349548b1f661d88241eb1f1f6c94513fb6d11ddcde930f1f19bf",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.32.2",
@@ -958,9 +1728,19 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 354520,
-      "sha256": "06ba18a9fcf423e9e904204fb2a82bf03ba807b6a19222bc9635b30e0b2d3a1e",
-      "built": "2026-11-16T07:11:38Z"
+      "size": 365984,
+      "sha256": "b4ae4c600d1a998678266c5652c4d6db04f76ce28c89958f78b52f512c01b6da",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.32.1",
@@ -971,9 +1751,19 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 354489,
-      "sha256": "5f9bcce1086a0c56e65b35e87417566eeedd7861e2a153dc5c5287faa400fe9c",
-      "built": "2026-11-16T07:05:45Z"
+      "size": 365964,
+      "sha256": "4c891bb060bf3b8e65655514c2530dc3fc1c4b1a9db03ad272bed9978d597909",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.32.0",
@@ -984,9 +1774,19 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 354443,
-      "sha256": "882bc2b5e303bfa6ec170f06cea4cdd96efb6d1c7accb29617c459f423ae10c1",
-      "built": "2026-11-16T07:07:05Z"
+      "size": 365858,
+      "sha256": "28400aa14c4a948dd3307e445ff381ab1cb3885062eaed89a0879ceb5215353d",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_BYTECODE_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.31.1",
@@ -997,9 +1797,18 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 352708,
-      "sha256": "d22a13e7c39c5af0c9a76c46f04db7ca27c2cfda6967c8b687e67e5bbe4fde43",
-      "built": "2026-11-16T07:06:33Z"
+      "size": 363208,
+      "sha256": "bb9357e336540f6a055ba52841a04453e0faa9ba02ada76313bb86e777edd831",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.31.0",
@@ -1010,9 +1819,18 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 352747,
-      "sha256": "2867bb09514f50d275af694b2c1526243614c5881fdb4d54ace8961cbffe5ac4",
-      "built": "2026-11-16T07:06:49Z"
+      "size": 363253,
+      "sha256": "2ce9a171995da20f972b82bdd6ce18c7250f5cec87df4886b0cbc9eba022cac7",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.30.1",
@@ -1023,9 +1841,18 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 347370,
-      "sha256": "17d6d3136b8df5ba07affe002757897753ba32997fa17ef99704dc3c34493987",
-      "built": "2026-11-16T07:06:55Z"
+      "size": 358055,
+      "sha256": "322da4202a6c74f07584bf628a77e6696b297b07cfced7f89fdf0b236b602a42",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.30.0",
@@ -1036,9 +1863,18 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 347288,
-      "sha256": "8135ab11ec3c804e7baf0060de1e660ab987335a4ebda84dee912b3d74ab8dda",
-      "built": "2026-11-16T07:06:44Z"
+      "size": 358004,
+      "sha256": "0fde60ca750b3d324df3d1f70e3b4d339a7fb9edac2b2fdf7a08f16773972c79",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.29.0",
@@ -1049,9 +1885,18 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 344601,
-      "sha256": "0109f827861f2f3258b9ef274d9b066d4574e3011235646398836f67c371fa23",
-      "built": "2026-11-16T07:07:09Z"
+      "size": 355681,
+      "sha256": "ffb6e2cd64642557fb9c14a624ab234858a04103556c4fa0b3202767367a73a6",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.28.0",
@@ -1062,9 +1907,18 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 342886,
-      "sha256": "76a031f6162fda6e6332c53b06c33ad17e31cf6723a97c8460f6b7969679b68c",
-      "built": "2026-11-16T07:07:09Z"
+      "size": 354131,
+      "sha256": "6f3c087658bcbca924c83f2d983bf697da04872a9299a9e53ee52753e27d3aea",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.27.2",
@@ -1075,9 +1929,18 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 340646,
-      "sha256": "763c12bce95ec383be34e3f51e4ef18028db07f60f0e83fe79b03e298b3bfa99",
-      "built": "2026-11-16T07:07:09Z"
+      "size": 351778,
+      "sha256": "16d66475680290867d88ef3969dc8478101722843e0b12a721c0e7e9907ac75d",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.27.1",
@@ -1088,9 +1951,18 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 340736,
-      "sha256": "878faf76a955f43b6b9a1025d6e298c57c5dc280485b585031fbeca296e197f2",
-      "built": "2026-11-16T07:07:13Z"
+      "size": 351853,
+      "sha256": "ce5b2897880f6f8e459bb7c4267080d26aa3fc57fc195dd1549e15c8e4a39c69",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.27.0",
@@ -1101,9 +1973,18 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 340748,
-      "sha256": "9704342bf38e8dc2372a014e1fdc1fc436b5c324f6797a385dfa529631296154",
-      "built": "2026-11-16T07:07:13Z"
+      "size": 351876,
+      "sha256": "eaf27743a642d2d83ab5a95a537ece6ce73845f87a09865a6b6f8aa79485cf4e",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.26.0",
@@ -1114,9 +1995,18 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 338670,
-      "sha256": "0a7baadf8524c33401ac86c650c91d5dd98448e96504e5d127f07eae3a4b5742",
-      "built": "2026-11-16T07:07:23Z"
+      "size": 349593,
+      "sha256": "a82cd422d720123cffbafe8c8657c8a5c1180028e48684be69fed8c1f0646bcf",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.25.3",
@@ -1127,9 +2017,18 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 337825,
-      "sha256": "bf022c6fba5c84200e0b91d23b987e8e2d908d6526fbdf99c91b3d99f9e48ae7",
-      "built": "2026-11-16T07:07:25Z"
+      "size": 348092,
+      "sha256": "7a07610a5337fc56ca69aeab96633918ecfc855835bd51368191badbdc25ea6d",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.25.2",
@@ -1140,9 +2039,18 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 337747,
-      "sha256": "2c866cdc358188e3e088b021d7ff79ce58417c4562f035be80e54879761ac66e",
-      "built": "2026-11-16T07:07:32Z"
+      "size": 347963,
+      "sha256": "e1bf304646d5e20f148620851bb8d259c2dc28d10fccd49c921fb3eea876c852",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.25.1",
@@ -1153,9 +2061,18 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 337672,
-      "sha256": "e5c8a4916ff0c36e331e3a7d412e34239a6ab196bec56de950fd164b041be429",
-      "built": "2026-11-16T07:07:36Z"
+      "size": 347890,
+      "sha256": "b1946ea6b70891d35f6535becd7faec971c4b6c9891f45f5bcc28c703703791b",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.25.0",
@@ -1166,9 +2083,18 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 337657,
-      "sha256": "c43cdca75c682bb3b78e67d91749cc7433cb30392b6b88bfec2fb409f53ef374",
-      "built": "2026-11-16T07:07:37Z"
+      "size": 347870,
+      "sha256": "516fba7d045efaa0cbb6596c3e2c210dfb9ccc7fe431701c847ed9bb1495d123",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_GEOPOLY",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.24.0",
@@ -1179,9 +2105,17 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 321161,
-      "sha256": "77a8a32b5e5013ca24016bd87b2079d40a8d4b9308a06646ca676fd2ed3fc8f1",
-      "built": "2026-11-16T07:07:36Z"
+      "size": 326788,
+      "sha256": "c890acf9b33072b6332c6ae84f27cfe7953052f78f77dbc3725670f1da589fd6",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.23.2",
@@ -1192,9 +2126,17 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 318294,
-      "sha256": "c846bd9e989e8bfe6d313cb8ed2a14b5ed0f6d3b370d5da038e9f843bf022bb0",
-      "built": "2026-11-16T07:07:41Z"
+      "size": 323790,
+      "sha256": "3cbc72c7e3524f8dba7f83b4accb1542b8a77d0394800a82d0fcb00c6536f6c2",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.23.1",
@@ -1205,9 +2147,17 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 318276,
-      "sha256": "c53a713fd06a4534e9e3b1a169695fdb2b8c91f403fb27553beac1fb95101842",
-      "built": "2026-11-16T07:07:41Z"
+      "size": 323788,
+      "sha256": "ea621a07469844953fb7215467351e9b4574acb43b1ec5fb7b436baaf359031f",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.23.0",
@@ -1218,9 +2168,17 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 318110,
-      "sha256": "2cf4df7c3115635c632c35cf149ceeecf18a5f60d74bf7950562be906c0ac7ca",
-      "built": "2026-11-16T07:07:55Z"
+      "size": 323637,
+      "sha256": "4eb9db0517ffa9493efaacce3e622ce8dfe4cea60b634b382bab51039b8b6c54",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.22.0",
@@ -1231,9 +2189,17 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 316952,
-      "sha256": "393d555cc727c50c955f41eb1930dd35fef1834127f82f20f5e51dc2b27c3c8e",
-      "built": "2026-11-16T07:07:57Z"
+      "size": 322449,
+      "sha256": "88e1e8cbf5273b4f3eeb87f1cebde50d47841471a4371af7bbf611fdc1aa81fe",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_OFFSET_SQL_FUNC",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.21.0",
@@ -1244,9 +2210,16 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 314727,
-      "sha256": "c7b88b585f1399940578b2f5d3f1ada525a2229ba41128d7366562eb971447a4",
-      "built": "2026-11-16T07:07:57Z"
+      "size": 320079,
+      "sha256": "0cd4ba92b5eae977a218cdab4fe9ed1ebe16c99fdd05e9b5631b3d1a2febfaad",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.20.1",
@@ -1257,9 +2230,16 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 314705,
-      "sha256": "1a98ee3c587b6179107dd56ea0e224fc73ec2d597f7408a0b2762b4e06999675",
-      "built": "2026-11-16T07:08:06Z"
+      "size": 320259,
+      "sha256": "08c17097459a7e8a0a1748dfcee009efb755cb1f3958eae69fbb62c0c14e57d6",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.20.0",
@@ -1270,9 +2250,16 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 314698,
-      "sha256": "3d714f458aaad09a0f8a4a50b8ebf2b7b4eee7e67f63af2aaf24ef4956ca3d27",
-      "built": "2026-11-16T07:08:06Z"
+      "size": 320253,
+      "sha256": "d9ecf1725873de335cbdc3d08eefc2960c743c98988bde1753ba340538969147",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_STMTVTAB",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.19.4",
@@ -1283,9 +2270,15 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 313951,
-      "sha256": "804f2d75712aae2ae27950971697a44754fc074b39df9543f0802c4c29ac86ee",
-      "built": "2026-11-16T07:08:12Z"
+      "size": 319217,
+      "sha256": "e5c9f83ab0223c9fda2ddf4c67c911879b2ac37c94594693227aeef6fd7f50b9",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.19.3",
@@ -1296,9 +2289,15 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 314041,
-      "sha256": "8032f5914a984c853ed45368878aad80b328ebea323000f48bc5d9e3736ec1fd",
-      "built": "2026-11-16T07:08:16Z"
+      "size": 319243,
+      "sha256": "64bb2219cf0ddde39237718babc3550d3a49fe3a87e4aca40932b71428557495",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.19.2",
@@ -1309,9 +2308,15 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 314014,
-      "sha256": "dde345dc60bca618eff070b13fffdf64bed64d52eb05aa3dd0e2b676ac84d463",
-      "built": "2026-11-16T07:08:23Z"
+      "size": 319215,
+      "sha256": "6d4fee5610b54408782ad74b69cf2b3be013ee1dd976fb270597faffcb4dbb09",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.19.1",
@@ -1322,9 +2327,15 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 314003,
-      "sha256": "3392c56e8d4475448250c5faad764a3055b933ba35a82d2abe11e5a712461903",
-      "built": "2026-11-16T07:08:36Z"
+      "size": 319202,
+      "sha256": "35e14403ed0a3d79af69f53b78256594605d64e80259a899635aaaa6ee25febb",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.19.0",
@@ -1335,9 +2346,15 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 313992,
-      "sha256": "dd566ba2b452670023c9eedd2ebd2f22a95f29b81b1e657682946a0f2080a9a0",
-      "built": "2026-11-16T07:08:36Z"
+      "size": 319189,
+      "sha256": "2c5fffc7c39cbcbb692c0588e61cea342add7e89c396db0f376597efe0467629",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.18.2",
@@ -1348,9 +2365,15 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 312589,
-      "sha256": "11242cd1a08c61c5ad10b5b08937886ed062b5da16b7a3e2cd55c027d1c8f8d1",
-      "built": "2026-11-16T07:08:36Z"
+      "size": 317933,
+      "sha256": "3e86f8c225b7f938120beaf7de7aaaaee89c38b52af06f4ca573eb4113b26ee7",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.18.1",
@@ -1361,9 +2384,15 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 312588,
-      "sha256": "b4d6d3fc0added4c8deec7f46d0bd8e1dad3803880b98fef24bfe2b0bf6fb714",
-      "built": "2026-11-16T07:21:25Z"
+      "size": 317939,
+      "sha256": "14c9e8abe9363a2c242dd1f9f4f64d3c2ccddbe04559e248a1681353df11d27b",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.18.0",
@@ -1374,9 +2403,15 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 312584,
-      "sha256": "7449d09804cd3f65b7a6de92d87773a3d4b19ee15ff21f9df6fd79f077b7a25e",
-      "built": "2026-11-16T07:22:12Z"
+      "size": 317938,
+      "sha256": "f19e3e4041196d9ffd1111e110c9d56ba3c49cce0b1583e05bf0b5106d1c8cbf",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.17.0",
@@ -1387,9 +2422,15 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 311267,
-      "sha256": "e04390a0c5f58961c2ffbb89f169e6cf88547eb7e93cd9e4a2c15765b072d24a",
-      "built": "2026-11-16T07:22:02Z"
+      "size": 316509,
+      "sha256": "d4ef65d43a13efb8f6a4c1b9d062386f553b864022f8dd2db742daefa23ab712",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.16.2",
@@ -1400,9 +2441,15 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 310246,
-      "sha256": "1026a75a476c60a6968e1b5a519e2dca556889fae4d25c71c598c83a3b07bfed",
-      "built": "2026-11-16T07:22:08Z"
+      "size": 315673,
+      "sha256": "830a65bb56395e21a54391831e816fe98864ab25a65482c5ea1a53c468398ea8",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.16.1",
@@ -1413,9 +2460,15 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 310180,
-      "sha256": "06f0930d0fc0b7442e8c79f343efdef87ad4d9f1cc81f660418ecc3d8bc0608e",
-      "built": "2026-11-16T07:22:12Z"
+      "size": 315600,
+      "sha256": "2012faef63b313d1001d8d874aa0ec011c55efb00d52058910e4bf1e33cdae43",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.16.0",
@@ -1426,9 +2479,15 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 310109,
-      "sha256": "61f69fb6f495627ab3eb0bda6af2b000bd4352b485ca3cd3b528ab52c13170b2",
-      "built": "2026-11-16T07:22:05Z"
+      "size": 315496,
+      "sha256": "d075726984133352f0f82fb58039859d933e39de4d910f7a3747e513fcbfe684",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.15.2",
@@ -1439,9 +2498,15 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 309049,
-      "sha256": "d3fcc07634d41d6ce7c806acd745838fdb6916f1293d894ae98ea688e74fd321",
-      "built": "2026-11-16T07:22:02Z"
+      "size": 314416,
+      "sha256": "7d29bfaeadeb7b91efabbbb571cc7462d9076b5618c7ffe0fc20f41e821756bb",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.15.1",
@@ -1452,9 +2517,15 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 308897,
-      "sha256": "cc33ba2f0ffb06d0ee7fefce9d786c671dc8256b2537626f7f07119609866907",
-      "built": "2026-11-16T07:22:02Z"
+      "size": 314273,
+      "sha256": "b0ccdb2b5417f9b56397370b740e167ba35e6f950f243012a436264bd461a5ee",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.15.0",
@@ -1465,9 +2536,15 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 308878,
-      "sha256": "eaf2476284fe16485bb3470c63deedfdf5ed4f3aa6b75c4dd83cf5f9d1c4ce69",
-      "built": "2026-11-16T07:22:08Z"
+      "size": 314255,
+      "sha256": "4d2c6aed86019a8b7728e1df81b4452f073debe760101d87735a516ce6898018",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.14.2",
@@ -1478,9 +2555,15 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 305151,
-      "sha256": "bb0dc1c1e725348236af85aadb76ee06f01b5de9e1424ae78c57fdb9c766e35c",
-      "built": "2026-11-16T07:22:34Z"
+      "size": 310009,
+      "sha256": "2c628026f3db3589bd6515ff1efc4bc103b4f154e30b6d95432e9d3d016787ad",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.14.1",
@@ -1491,9 +2574,15 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 304981,
-      "sha256": "a0fac97e0155a013f1360b1a529154ecfb02663f43aa260760efe28f76b3362a",
-      "built": "2026-11-16T07:22:34Z"
+      "size": 309846,
+      "sha256": "90a85fa9cd44d2fbd3782c1ac1856c72c6431d366035e13b74e6e8ab4687033f",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.14.0",
@@ -1504,9 +2593,15 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 304954,
-      "sha256": "80b74d72761b8243bc77e37f1db2291ad720819e7d6daee546930a191007044f",
-      "built": "2026-11-16T07:22:39Z"
+      "size": 309792,
+      "sha256": "14cfc6e02c3c0b149c2f1f22f06edede008212c149ff4d2a59b78e2d528fb826",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.13.0",
@@ -1517,9 +2612,14 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 304264,
-      "sha256": "7b7a868d3521074f549831c33bf9a9b5cb4b423b864d457e27bd6bdf315a8a5e",
-      "built": "2026-11-16T07:22:47Z"
+      "size": 308949,
+      "sha256": "5762006ed933d2f9136b162226a95a71a94e3b110f954cb424b7582b4ed9c2df",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.12.2",
@@ -1530,9 +2630,14 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 303984,
-      "sha256": "27b51951fd282a6fde82b2a5070a1ac7f349c91e3f8e9db8687ff3fde60dc44a",
-      "built": "2026-11-16T07:22:47Z"
+      "size": 308769,
+      "sha256": "c8922be09d4a8c42357667e898ef35ba9f4a90fc19a23bc8bca1289226b6f734",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.12.1",
@@ -1543,9 +2648,14 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 304006,
-      "sha256": "0fc6ccec0cf0c965f1838bc48cdcfc8ef0bdb37aafeee9aaf46194fea5c295d6",
-      "built": "2026-11-16T07:22:45Z"
+      "size": 308789,
+      "sha256": "4e5a060077a40743dc1b6d427bd26417d1e5e19f28e77b1f2041d8f2209106ce",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.12.0",
@@ -1556,9 +2666,14 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 303958,
-      "sha256": "f0aec7ec667661b1e8a5cb3722205cdd9caab3391b13758696da8f001fb9e0ad",
-      "built": "2026-11-16T07:22:47Z"
+      "size": 308713,
+      "sha256": "071cc9254d82ffc05019b76022fc7ef6790ff9297d17c61d1aa686b95e8ed913",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.11.1",
@@ -1569,9 +2684,14 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 302399,
-      "sha256": "02f644059d776661cd30dca33025c3f68339dde12ef8e4cc3c63e7777c59bf1f",
-      "built": "2026-11-16T07:22:45Z"
+      "size": 307207,
+      "sha256": "bd9297c3c421d76cddbb3047d909a6005bdb5fa18f43a67d79a155ba42d7fe5c",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.11.0",
@@ -1582,9 +2702,14 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 302374,
-      "sha256": "bd0139a65010f447906bae784f6f8867a1da0a676b27de1ffc196f253ea4957e",
-      "built": "2026-11-16T07:22:59Z"
+      "size": 307165,
+      "sha256": "04ae9216acd89db4e9354e3c5061241b24271d21217c2cd28b32ce57f2308a1c",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.10.2",
@@ -1595,9 +2720,14 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 298830,
-      "sha256": "a43bd0711c3bc2eac0ed27e164b506939686ed03d0ef62764dbabe3cea8ee16b",
-      "built": "2026-11-16T07:22:59Z"
+      "size": 303664,
+      "sha256": "b66bf7c52bd19adaed12003948dd7404ff39fb94ca4efb599eab81d80fd77880",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.10.1",
@@ -1608,9 +2738,14 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 298830,
-      "sha256": "dfa7afca7636f52304690c8f30e4653ef03ba7c5a67c8bbe226246014ebb559c",
-      "built": "2026-11-16T07:23:03Z"
+      "size": 303671,
+      "sha256": "3ea3f90a4dc1a8d43b41e983239e19c03bb5797eb9017d917cba1889e485ec54",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.10.0",
@@ -1621,9 +2756,14 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 298805,
-      "sha256": "cd9a6c948801d4072408e36e2b6f258ff92aee74e74c75ae50e32dff77819c76",
-      "built": "2026-11-16T07:23:10Z"
+      "size": 303597,
+      "sha256": "8a9c4de7c9c90f7f24e946ca3c29e3b93923c694d957eb8624c6e9ed8f8120cf",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.9.3",
@@ -1634,9 +2774,14 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 297421,
-      "sha256": "93491eaa70a793a6eefd44aa561fc90be29700e8972d6ec6d16f6baea27c7424",
-      "built": "2026-11-16T07:23:13Z"
+      "size": 302214,
+      "sha256": "5d050c99ffa2c6822586992afb8c6c04808ec43a1b40f6a5023648e0a0c65aa1",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.9.2",
@@ -1647,9 +2792,14 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 297420,
-      "sha256": "71626f821c9ae4447b53178e87ab34d47f9680915963a800f184634e5f726d6a",
-      "built": "2026-11-16T07:23:13Z"
+      "size": 302214,
+      "sha256": "225628a61e23aef1608e44828f60141807c02846628b81e019c3fa07e792dbe4",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.9.1",
@@ -1660,9 +2810,14 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 297389,
-      "sha256": "e59e1e62f4c38f90065d737132ff120224dc09d57077af17f159d104534214fc",
-      "built": "2026-11-16T07:23:13Z"
+      "size": 302201,
+      "sha256": "63c276b5b1b7758bf8a1398f133d202135122b0e53b1af544c6c46c9ba4923e1",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.9.0",
@@ -1673,9 +2828,14 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 297363,
-      "sha256": "d6ddfc428f09e1059574651dd0d6b2d2d898a351cb392b2382e8f926e6cb611a",
-      "built": "2026-11-16T07:23:20Z"
+      "size": 302203,
+      "sha256": "b2e603cdc7dcfd91a35d7ae18366385a7359be1579f98d1c372b8997e898b109",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_DBSTAT_VTAB",
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.8.11.1",
@@ -1686,9 +2846,13 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 256451,
-      "sha256": "560ae366032d79c20e0035068b73089f6d43172795e90ac41765ef9812f829cf",
-      "built": "2026-11-16T07:23:26Z"
+      "size": 259449,
+      "sha256": "04268ee8765152af268864d47bbf048b9bcfaddb4e27951dc91c0620546f144d",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.8.11",
@@ -1699,9 +2863,13 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 256389,
-      "sha256": "34350cb7fb6593b621625c59170fa688d568fb83d498138bd1a8540b24885bd8",
-      "built": "2026-11-16T07:23:26Z"
+      "size": 259413,
+      "sha256": "66678981ea5990254611f9ecd59f8d290a5aecba400cef2a49b53672b52791ae",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.8.10.2",
@@ -1712,9 +2880,13 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 254249,
-      "sha256": "96606ef1f7ce7ce23499cc4e0ce119a5dd6d2cb97bb4878b9cb059fb0e091520",
-      "built": "2026-11-16T07:23:31Z"
+      "size": 257241,
+      "sha256": "026163666442e2e6a01f7c89cff5311b0db6fab3523f11ef472f699a503f599c",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.8.10.1",
@@ -1725,9 +2897,13 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 254243,
-      "sha256": "b7625fcf67ea6e9cc2154c5bc5327b5f7412cdf536e1dc1c00950acb903a9d43",
-      "built": "2026-11-16T07:23:38Z"
+      "size": 257229,
+      "sha256": "c20a85c2fd257c2af12d27cc98be71c9de0abab912ff9d1d37613ee2da0dda80",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.8.10",
@@ -1738,9 +2914,13 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 254240,
-      "sha256": "763e47633992cca41562f22e205236ce4fc952b47a6a5f8a444baa84441e6e87",
-      "built": "2026-11-16T07:23:41Z"
+      "size": 257211,
+      "sha256": "9bc9c54e16293006a104d9b6500e5abec1dd4c91c986929852d5fec44f6929f1",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.8.9",
@@ -1751,9 +2931,13 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 252907,
-      "sha256": "1698b7361292c3884631df7637c335721960659345b7d2db564dbd8935b359bc",
-      "built": "2026-11-16T07:23:41Z"
+      "size": 255820,
+      "sha256": "c4d81b880fc1cd51e93781090726980ce467f41575ef573a5df6c848f2b4962e",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.8.8.3",
@@ -1764,9 +2948,13 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 251354,
-      "sha256": "2b4c3e7ed62547ecbd05de3c0f5d4c1c3d042298002ca61a4e80813d65e56644",
-      "built": "2026-11-16T07:23:41Z"
+      "size": 254139,
+      "sha256": "e1eeafd44f2258131f1729c21e0dd0ce8deeb246cf662769e0620d5003fc9c91",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.8.8.2",
@@ -1777,9 +2965,13 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 251340,
-      "sha256": "08cd3a68cd2f923f719093c696babb472d7de41470627dc5ef79278927ba8f5f",
-      "built": "2026-11-16T07:23:46Z"
+      "size": 254110,
+      "sha256": "2597a957c3d3e7a3ba2c8b9b95e840d4c069f5929afc6f56bccb46535ee01f53",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.8.8.1",
@@ -1790,9 +2982,13 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 251330,
-      "sha256": "c68cf76307e899c1480687ff29add003a6c0470c3efcd254dc2a403b5f0e631e",
-      "built": "2026-11-16T07:23:52Z"
+      "size": 254101,
+      "sha256": "294c29baa35f12a54c2f8be32fa689154dcda18b18d353dea2c587d63a6d6ad8",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.8.8",
@@ -1803,9 +2999,13 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 251337,
-      "sha256": "22be5b688b4e191b4433c64d0cb89e37b20cde1231569c0c515c28e59163e920",
-      "built": "2026-11-16T07:23:52Z"
+      "size": 254076,
+      "sha256": "971d8ef74a07b6ff268c3d132a474f4d7961a6159f70345d80d0ffabcb7b1a4e",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.8.7.4",
@@ -1816,9 +3016,13 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 249631,
-      "sha256": "341745c6999ad28c99105a22036ef089060b81cb3cbe63e40d0bf4f8414ba70d",
-      "built": "2026-11-16T07:23:55Z"
+      "size": 252362,
+      "sha256": "b1c29dc518ea743944d39a929b5406c7ecc651491fd038e73e83a3725c37dcd8",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.8.7.3",
@@ -1829,9 +3033,13 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 249614,
-      "sha256": "f5b9957591914f837d5353c9f87c4331e825a865bd8edd59349913aa641d4c78",
-      "built": "2026-11-16T07:24:01Z"
+      "size": 252379,
+      "sha256": "a73c95b97a884849352274a9051dde2991243ee73e16e1326650a357d57d2bf5",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.8.7.2",
@@ -1842,9 +3050,13 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 249582,
-      "sha256": "cee6c30ab229b2b401b087aba42e890550f35d1f7cf73d29552bf46e93411da0",
-      "built": "2026-11-16T07:24:05Z"
+      "size": 252340,
+      "sha256": "3b919f0196a7c7d49ee1cd3ded3f3912bd36c3ef1accee68bc8c935d1eaebc4d",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.8.7.1",
@@ -1855,9 +3067,13 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 249515,
-      "sha256": "54735b533baa817653394b586d58d34d26cc75157edba41fe0fda01dae16ccd6",
-      "built": "2026-11-16T07:24:05Z"
+      "size": 252240,
+      "sha256": "ef7ac504908eadf1a1f342982740f6fdbe4b7b849b0a20396c8533b3677737ce",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.8.7",
@@ -1868,9 +3084,13 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 249499,
-      "sha256": "169995bb42fdbd5686408a3a61fa5f7eb71b6e060d8bdbfc28db25fcc084af9c",
-      "built": "2026-11-16T07:24:05Z"
+      "size": 252233,
+      "sha256": "0e1a902ebc6ffe1b4fa4b6a89fd36c9a0166d59762221d258be5e3f5874b177f",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.8.6.1",
@@ -1881,9 +3101,13 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 247928,
-      "sha256": "ac4c736e6bd1f2b87cc2d18b8511432a9c09f31d8c9cca75994df12e0fb6c227",
-      "built": "2026-11-16T07:24:09Z"
+      "size": 250580,
+      "sha256": "0db81b27b6c6c756d157cf0890127944159ba2ed7297d26d5d3d4a8816c36bf1",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.8.6",
@@ -1894,9 +3118,13 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 247952,
-      "sha256": "4175c3777819ae0cc4256f0ac840fda4e66df4148e9d474747408b397bf73dc5",
-      "built": "2026-11-16T07:24:15Z"
+      "size": 250575,
+      "sha256": "7cc5f8b34c0ea21b7be997a49c28b3e15d4e6c2b010b737c66e5540fb79406d2",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.8.5",
@@ -1907,9 +3135,13 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 242917,
-      "sha256": "0e8f2dc48792b673407ea7db02d150a300a11b559becf2254f7e4f1e184a6764",
-      "built": "2026-11-16T07:24:15Z"
+      "size": 245580,
+      "sha256": "04844bf7d582bb0c776cec136d5fa29714382aadb6d09b2dde683b21b9dcd686",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.8.4.3",
@@ -1920,9 +3152,13 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 240203,
-      "sha256": "af16f05c9dfe81204c493eecc9f99df06f9f0f55c3d10c939b5d5b008150c334",
-      "built": "2026-11-16T07:24:18Z"
+      "size": 242771,
+      "sha256": "906f46869fb19bbf30ac3090b078d468f089733453df2af4c4c7b05cc6b058a9",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.8.4.2",
@@ -1933,9 +3169,13 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 240237,
-      "sha256": "80773b2c6006cdc4871cfd8c38e90dbd4ff2585d02815a504d4735909bb804b3",
-      "built": "2026-11-16T07:24:28Z"
+      "size": 242741,
+      "sha256": "062de4052e405867fa9c201c509d56cffefd4907e821a533bc692b3cd0048c33",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.8.4.1",
@@ -1946,9 +3186,13 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 240186,
-      "sha256": "19d86c59a85de9ca8af8064581fdb4cab15902d9c8e4a27f21ec363c876dfee0",
-      "built": "2026-11-16T07:24:35Z"
+      "size": 242762,
+      "sha256": "5614e0d8ad05b3995bb268ccb6b03ddfe6432198456bc9bee1bbad0892e99472",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.8.4",
@@ -1959,9 +3203,13 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 240178,
-      "sha256": "dfb847228412cbea9348bf6e150fc4c0060d208511b148fd94e38826da1cf532",
-      "built": "2026-11-16T07:24:36Z"
+      "size": 242742,
+      "sha256": "cfcc1e9eb02c55e22e0b8fa761a5370b12c5d91532298a3937dcc9c10661744d",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.8.3.1",
@@ -1972,9 +3220,13 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 239114,
-      "sha256": "ba6feff93ba6b27648dff66c31ca444e8184fb6671e42524db17bbf7a12470f7",
-      "built": "2026-11-16T07:24:42Z"
+      "size": 241817,
+      "sha256": "9b086fc7a76adda0d2e70160b9734d03fae9000df3a927d0a5a153090d116d08",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.8.3",
@@ -1985,9 +3237,13 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 239142,
-      "sha256": "52a1c8d7f3ef9977dbe237ea0b7fb266fe87d12d8f93804aa91f49c29c603e60",
-      "built": "2026-11-16T07:24:51Z"
+      "size": 241832,
+      "sha256": "3cf64349c2a88a3494acee74a0c2844ccfecbefa4aa6a772c20892c6e7f5ab15",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.8.2",
@@ -1998,9 +3254,13 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 239558,
-      "sha256": "6a87b8bad75f7c468d5e488a6143180e496278b46a39ef5ed484630f887a0fa7",
-      "built": "2026-11-16T07:24:57Z"
+      "size": 242163,
+      "sha256": "9081169097795a7eeecbb60c88df2b72344955bb9993f8b94dbd67f20e01d353",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_EXPLAIN_COMMENTS",
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.8.1",
@@ -2011,9 +3271,12 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 235972,
-      "sha256": "4203b1e45c221b15084597996aa2aee6bb17c29ac8b413b6a2e4542a01cdfacf",
-      "built": "2026-11-16T07:24:57Z"
+      "size": 236402,
+      "sha256": "76b9772b6be726b1c7cd0530d3b55810893b5e1b875fb4a268a3dc0cf1cbe516",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.8.0.2",
@@ -2024,9 +3287,12 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 230338,
-      "sha256": "94da81cc10355b11548b2401ed728b805a3bc5a6b65bae5ee8395771fd5a1d20",
-      "built": "2026-11-16T07:25:00Z"
+      "size": 230831,
+      "sha256": "4fadc079578620e53a5541814ad171a2d04a29542647f263f1e4f32916c84c8a",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.8.0.1",
@@ -2037,9 +3303,12 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 230356,
-      "sha256": "0429565825b86bd1fda36004dd35aa12b54b881095aef55f7808f3e3fe94e576",
-      "built": "2026-11-16T07:25:10Z"
+      "size": 230830,
+      "sha256": "45a549816e77e758aec4b54e91d0e174f79f6401bd76525201cdde4998b4eb21",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.8.0",
@@ -2050,9 +3319,12 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 230328,
-      "sha256": "21c31548c116002e39ba990efaecf63bcdc1f8c616ce273daa74525e13453723",
-      "built": "2026-11-16T07:25:10Z"
+      "size": 230779,
+      "sha256": "f7813de657a00d1e5819b535335a160e1d8325060134ccbf93ff7857fdc11543",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.7.17",
@@ -2063,9 +3335,12 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 228171,
-      "sha256": "b81348c2bd2b9c890b2033fe779ddcec8809e195989283ad39072dc676a18f95",
-      "built": "2026-11-16T07:25:13Z"
+      "size": 228558,
+      "sha256": "6cea1144315845c1988d9d8997a9e4544dda90449518c66fdcba5333e62f3831",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.7.16.2",
@@ -2076,9 +3351,12 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 225520,
-      "sha256": "261db2ec17275a8cd7a4ca0ecff9012e9f98540004e2d8acc8de519cec26e494",
-      "built": "2026-11-16T07:25:13Z"
+      "size": 225956,
+      "sha256": "587ead492da0c7503f654df540d2074e373950b0568260f9aeaa3f842d0a41a2",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.7.16.1",
@@ -2089,9 +3367,12 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 225520,
-      "sha256": "fb0d7ac52970748ce93ae6c55e81fa8dedbee300fe911a7c8638e91fe43d66f9",
-      "built": "2026-11-16T07:25:21Z"
+      "size": 225953,
+      "sha256": "f76a8b8eb9d21c7515544c93be9b57840e321276a1f54f08f4990d571739a07e",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.7.16",
@@ -2102,9 +3383,12 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 225446,
-      "sha256": "87dc6384469ef24221cf859142d73158d0d6581ca2040ac0bbff595dea9a567f",
-      "built": "2026-11-16T07:25:27Z"
+      "size": 225840,
+      "sha256": "fc5e116c9861a2defcb0987d5f98c74a7c8421bedc262fa345515eddcd4e5e13",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.7.15.2",
@@ -2115,9 +3399,12 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 223346,
-      "sha256": "90591f012093adc079d4a088873cb46c47fc9bed4baabf62f42db9e5c61c3633",
-      "built": "2026-11-16T07:25:27Z"
+      "size": 223771,
+      "sha256": "73bee90d7d0602cde6622697730ebb6a88d8027a39bd7641066677ef20ae0633",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.7.15.1",
@@ -2128,9 +3415,12 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 223346,
-      "sha256": "4f48cb27f5dedacadfa445ee255dc1cc4ca4fb5a80524f162a818bf3eee72824",
-      "built": "2026-11-16T07:25:29Z"
+      "size": 223759,
+      "sha256": "dccdd9a000fe0bf72b4c7db2a0c8bece380467802130ee7a86a5bea0c9a95e03",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     },
     {
       "sqlite_version": "3.7.15",
@@ -2141,9 +3431,12 @@
       "python_tag": "cp314",
       "abi_tag": "cp314",
       "platform_tag": "pyemscripten_2026_0_wasm32",
-      "size": 223328,
-      "sha256": "c35ddf5322b49527fb68a9980264dd8b63f148cd9ae400e3cbe357f16b32974c",
-      "built": "2026-11-16T07:25:39Z"
+      "size": 223755,
+      "sha256": "f8dda62097f30bdb22145e4daf2c2baaf8853ffd846eafa9c199d77d2f6b277b",
+      "built": "2026-12-25T06:50:28Z",
+      "build_flags": [
+        "SQLITE_ENABLE_UPDATE_DELETE_LIMIT"
+      ]
     }
   ]
 }
